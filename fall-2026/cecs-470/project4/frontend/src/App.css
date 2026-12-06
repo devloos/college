@@ -1,0 +1,23 @@
+.App {
+  max-width: 40rem;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+form,
+.user {
+  margin-bottom: 1rem;
+}
+
+input {
+  margin: 0 0.5rem;
+}
+
+button {
+  margin-right: 0.5rem;
+}
+
+.user .text {
+  display: inline-block;
+  min-width: 20rem;
+}
